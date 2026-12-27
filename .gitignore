@@ -1,0 +1,8 @@
+node_modules/
+dist/
+data/
+.env
+*.log
+twiggy_genie_v1.zip
+evals/results.json
+.DS_Store
